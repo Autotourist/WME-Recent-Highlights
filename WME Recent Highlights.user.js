@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WME Recent Highlights
 // @namespace    https://github.com/Autotourist/WME-Recent-Highlights
-// @version      2026.06.10.1
+// @version      2026.12.08.1
 // @license      GPL-3.0-or-later
 // @description  Highlights recent changes with multi-level checkbox filter.
 // @author       Autotourist

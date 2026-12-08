@@ -2,6 +2,12 @@
 
 [![Install from Greasy Fork](https://img.shields.io/badge/Install%20from-Greasy%20Fork-670000?style=for-the-badge&logo=greasyfork&logoColor=white)](https://greasyfork.org/ru/scripts/609382-wme-recent-highlights)
 
+| **General selection by editor rank** | **General selection by lock level** |
+| :---: | :---: |
+| <a href="https://raw.githubusercontent.com/Autotourist/WME-Recent-Highlights/773b24c639f8a0ddf08b7fb4610ddafbc227af8d/RPSH-editor_levels.png"><img src="https://raw.githubusercontent.com/Autotourist/WME-Recent-Highlights/773b24c639f8a0ddf08b7fb4610ddafbc227af8d/RPSH-editor_levels.png" width="100%"></a> | <a href="https://raw.githubusercontent.com/Autotourist/WME-Recent-Highlights/773b24c639f8a0ddf08b7fb4610ddafbc227af8d/RPSH-lock_levels.png"><img src="https://raw.githubusercontent.com/Autotourist/WME-Recent-Highlights/773b24c639f8a0ddf08b7fb4610ddafbc227af8d/RPSH-lock_levels.png" width="100%"></a> |
+| **Selection of a specific editor** | **Selection of places** |
+| <a href="https://raw.githubusercontent.com/Autotourist/WME-Recent-Highlights/773b24c639f8a0ddf08b7fb4610ddafbc227af8d/RPSH-personally.png"><img src="https://raw.githubusercontent.com/Autotourist/WME-Recent-Highlights/773b24c639f8a0ddf08b7fb4610ddafbc227af8d/RPSH-personally.png" width="100%"></a> | <a href="https://raw.githubusercontent.com/Autotourist/WME-Recent-Highlights/773b24c639f8a0ddf08b7fb4610ddafbc227af8d/RPSH-places.png"><img src="https://raw.githubusercontent.com/Autotourist/WME-Recent-Highlights/773b24c639f8a0ddf08b7fb4610ddafbc227af8d/RPSH-places.png" width="100%"></a> |
+
 🌐 **Languages:** [English](#english) | [Русский](#русский)
 
 ## English

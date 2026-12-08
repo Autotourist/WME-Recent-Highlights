@@ -464,7 +464,7 @@
 
         return `
             <div id="sidepanel-rpsh-inner" style="padding: 10px; font-family: sans-serif;">
-                <h4 style="margin-bottom:10px;">RPSH v1.261 Pro</h4>
+                <h4 style="margin-bottom:10px;">RPSH</h4>
 
                 <div id="rphUserContainer" style="background: #e8f4fd; padding: 10px; border-radius: 5px; margin-bottom: 12px; border: 1px solid #b8daff; transition: opacity 0.3s;">
                     <label style="font-weight:bold; font-size: 11px; display:block; margin-bottom:5px;">EDITORS ON SCREEN:</label>

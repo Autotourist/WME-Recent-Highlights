@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         WME Recent Highlights
 // @namespace    https://github.com/Autotourist/WME-Recent-Highlights
-// @version      2026.12.08.1
+// @version      2026.12.13.1
 // @license      GPL-3.0-or-later
 // @description  Highlights recent changes with multi-level checkbox filter.
 // @author       Autotourist
@@ -452,6 +452,14 @@
     }
 
     function getTabHTML() {
+        const isRu = (navigator.language || navigator.userLanguage || 'en').toLowerCase().startsWith('ru');
+        const authorProfileUrl = isRu
+            ? 'https://greasyfork.org/ru/users/1670546-autotourist'
+            : 'https://greasyfork.org/en/users/1670546-autotourist';
+        const authorLinkText = isRu
+            ? 'Другие скрипты от Autotourist ↗'
+            : 'More scripts by Autotourist ↗';
+
         let levelCheckboxes = '';
         for (let i = 1; i <= 6; i++) {
             let rank = i - 1;
@@ -468,7 +476,7 @@
 
                 <div id="rphUserContainer" style="background: #e8f4fd; padding: 10px; border-radius: 5px; margin-bottom: 12px; border: 1px solid #b8daff; transition: opacity 0.3s;">
                     <label style="font-weight:bold; font-size: 11px; display:block; margin-bottom:5px;">EDITORS ON SCREEN:</label>
-                    <select id="rphUserSelect" style="width:100%; margin-bottom: 8px; padding: 4px; border: 1px solid #ccc; border-radius: 3px; color: black;"">
+                    <select id="rphUserSelect" style="width:100%; margin-bottom: 8px; padding: 4px; border: 1px solid #ccc; border-radius: 3px; color: black;">
                         <option value="">-- All Editors (No Filter) --</option>
                     </select>
                     <div style="display:flex; justify-content: space-between; font-size: 11px;">
@@ -512,6 +520,10 @@
                 </div>
 
                 <div id="rphStats" style="text-align:center; font-weight:bold; font-size:11px; margin-top:15px; color:#666;"></div>
+
+                <div style="margin-top:14px; padding-top:10px; border-top:1px solid #e0e0e0; text-align:center; font-size:11.5px;">
+                    <a id="rphAuthorLink" href="${authorProfileUrl}" target="_blank" rel="noopener noreferrer" style="color:#1e88e5; text-decoration:none; font-weight:500;">${authorLinkText}</a>
+                </div>
             </div>
         `;
     }
@@ -547,6 +559,11 @@
             settings.selectedLevels = selected;
             saveSettings();
         });
+
+        $('#rphAuthorLink').hover(
+            function() { $(this).css('text-decoration', 'underline'); },
+            function() { $(this).css('text-decoration', 'none'); }
+        );
 
         updateUIState();
     }

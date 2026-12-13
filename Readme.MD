@@ -73,9 +73,6 @@
 ### 📄 License & Info
 
 * **Author:** Autotourist
-
-* **Version:** `2026.06.10.1`
-
 * **License:** `GPL-3.0-or-later`
 
 * **Repository:** [github.com/Autotourist/WME-Recent-Highlights](https://github.com/Autotourist/WME-Recent-Highlights)
@@ -143,9 +140,6 @@
 ### 📄 Лицензия и информация
 
 * **Автор:** Autotourist
-
-* **Версия:** `2026.06.10.1`
-
 * **Лицензия:** `GPL-3.0-or-later`
 
 * **Репозиторий:** [github.com/Autotourist/WME-Recent-Highlights](https://github.com/Autotourist/WME-Recent-Highlights)
